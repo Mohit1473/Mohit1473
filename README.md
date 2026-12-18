@@ -1,10 +1,10 @@
 # Hi, I'm Mohit 👋
 
-I build practical data and machine-learning tools that explain their decisions,
-from resume screening to dashboards that people can trust and check.
+I build practical data, machine-learning and security tools that explain their decisions,
+from resume screening to a security lab that catches attacks as they happen.
 
-- 🔭 Currently building **[Lens](https://github.com/Mohit1473/lens)**, an explainable resume screener
-- 🌱 Learning: machine learning, NLP and full-stack web apps
+- 🔭 Currently building **[Loyalock](https://github.com/Mohit1473/loyalock)**, a security lab that attacks, detects and stops threats against a supermarket loyalty program
+- 🌱 Learning: machine learning, security analytics and full-stack web apps
 
 ## Featured project
 
@@ -26,13 +26,18 @@ final decision.
 
 ## More projects
 
-### [Customer churn prediction and fairness audit](https://github.com/Mohit1473/case-studies-assignment-1)
+### [Loyalock: attack, detect and stop threats to a loyalty program](https://github.com/Mohit1473/loyalock)
 
-Predicts which customers will leave a telecom company (k-nearest neighbours) and a bank
-(random forest), then checks the models properly: stratified 5-fold cross-validation,
-learning curves, feature importance, and a Fairlearn bias audit across gender, age and country.
+A self-contained security lab around FreshCart, a fictional supermarket with 1,000 fake
+loyalty members. The same attack is run against a deliberately vulnerable build and a
+hardened one, while a separate SOC console watches every login and query.
 
-`Python` `scikit-learn` `pandas` `Fairlearn` `Jupyter`
+- **Three real-world scenarios:** bulk member data theft (SQL injection), account takeover and points theft
+- **Live containment:** block a session, lock an account or freeze all redemptions mid-attack
+- **Separated like a real company:** the shop, the SOC console and the lab controller are kept apart
+- **Everything is evidence:** structured security events, exportable for SIEM tools
+
+`Python` `Flask` `SQLite` `OWASP` `Incident response` `Security logging`
 
 ## Tech I use
 
@@ -40,5 +45,6 @@ learning curves, feature importance, and a Fairlearn bias audit across gender, a
 |---|---|
 | Languages | Python, TypeScript, JavaScript, SQL |
 | Data and ML | pandas, scikit-learn, Fairlearn, TF-IDF, NumPy |
-| Web | Next.js, React, Streamlit, HTML, CSS |
+| Web | Next.js, React, Flask, Streamlit, HTML, CSS |
+| Security | OWASP Top 10, secure coding, access control, security logging, incident response |
 | Tools | Git, GitHub Actions, Vercel, VS Code, Jupyter |

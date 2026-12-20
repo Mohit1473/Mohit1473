@@ -1,10 +1,9 @@
 # Hi, I'm Mohit 👋
 
-I build practical data, machine-learning and security tools that explain their decisions,
-from resume screening to a security lab that catches attacks as they happen.
-
-- 🔭 Currently building **[Loyalock](https://github.com/Mohit1473/loyalock)**, a security lab that attacks, detects and stops threats against a supermarket loyalty program
-- 🌱 Learning: machine learning, security analytics and full-stack web apps
+- 🎓 Master of Data Science student at RMIT University, Melbourne
+- 🧠 Interested in machine learning, data analytics, AI agents and security
+- 🤝 Happy to connect about data, ML and AI work
+- ✉️ Reach me at mohitsaiml2025@gmail.com
 
 ## Featured project
 
@@ -47,4 +46,4 @@ hardened one, while a separate SOC console watches every login and query.
 | Data and ML | pandas, scikit-learn, Fairlearn, TF-IDF, NumPy |
 | Web | Next.js, React, Flask, Streamlit, HTML, CSS |
 | Security | OWASP Top 10, secure coding, access control, security logging, incident response |
-| Tools | Git, GitHub Actions, Vercel, VS Code, Jupyter |
+| Tools

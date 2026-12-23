@@ -1,11 +1,29 @@
 # Hi, I'm Mohit 👋
 
 - 🎓 Master of Data Science student at RMIT University, Melbourne
-- 🧠 Interested in machine learning, data analytics, AI agents and security
+- 🧠 Interested in machine learning, generative AI, AI agents, data analytics and security
 - 🤝 Happy to connect about data, ML and AI work
 - ✉️ Reach me at mohitsaiml2025@gmail.com
 
-## Featured project
+## Featured projects
+
+### [Compass: train and tram trips across Victoria, answered from the data](https://github.com/Mohit1473/compass) · [Live demo](https://compass-y753.onrender.com)
+
+![Compass answering a Deer Park to Richmond question](https://raw.githubusercontent.com/Mohit1473/compass/main/docs/screenshots/web-journey.png)
+
+Compass is an AI agent for Melbourne's Metro, V/Line and tram commuters. Ask *"I live in
+Deer Park. How do I get to Richmond by 9 tomorrow?"* and it finds your nearest station and
+the latest train that still gets you there. The language model only words the answer:
+every time and platform comes from the real timetable and live feeds, and code checks
+each number before you see it.
+
+- **Grounded answers:** a guard refuses any time, platform or percentage the data doesn't back
+- **Trains, trams and the walk between them,** from any suburb, street or misspelt station name
+- **"Use my location", privately:** never logged and never sent to the AI
+- **Works when the AI doesn't:** Groq first, Gemini as backup, then rule-based answers from the timetable
+- **Evaluated:** 63 of 63 test questions correct, 10 of 10 prompt injections resisted
+
+`Python` `LLM agents` `Tool calling` `Groq` `Gemini` `GTFS` `SQLite` `Render` `GitHub Actions`
 
 ### [Lens: explainable resume screening](https://github.com/Mohit1473/lens) · [Live demo](https://lens-xr1e.vercel.app)
 
@@ -43,7 +61,8 @@ hardened one, while a separate SOC console watches every login and query.
 | Area | Tools |
 |---|---|
 | Languages | Python, TypeScript, JavaScript, SQL |
+| AI and LLMs | Tool-calling agents, Groq, Gemini, prompt-injection defences, evaluation |
 | Data and ML | pandas, scikit-learn, Fairlearn, TF-IDF, NumPy |
 | Web | Next.js, React, Flask, Streamlit, HTML, CSS |
 | Security | OWASP Top 10, secure coding, access control, security logging, incident response |
-| Tools
+| Tools | Git, GitHub Actions, VS Code, Vercel, Render |

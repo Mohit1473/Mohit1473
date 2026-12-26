@@ -25,21 +25,21 @@ each number before you see it.
 
 `Python` `LLM agents` `Tool calling` `Groq` `Gemini` `GTFS` `SQLite` `Render` `GitHub Actions`
 
-### [Lens: explainable resume screening](https://github.com/Mohit1473/lens) · [Live demo](https://lens-xr1e.vercel.app)
+### [MyWay: plan a trip around Australia, day by day](https://github.com/Mohit1473/myway) · [Live demo](https://myway-z5kt.onrender.com)
 
-![Lens in motion](https://raw.githubusercontent.com/Mohit1473/lens/main/docs/screenshots/web-motion.gif)
+![MyWay home page](https://raw.githubusercontent.com/Mohit1473/myway/main/docs/screenshots/web-home.png)
 
-Lens ranks resumes against a job description and shows exactly why each candidate scored
-the way they did, with quotes from the resume as evidence. A person always makes the
-final decision.
+MyWay turns your dates, budget and interests into a full Australian trip. Every day is dated
+and timed, with places to see, prices, hotels and the weather, and the finished plan
+downloads as a printable PDF.
 
-- **Explainable scoring:** 65% skills, 20% keywords, 15% text similarity, all visible
-- **Review queue:** suggested rejections with reasons, confirmed by a person
-- **Hiring pipeline:** drag candidates from New to Hired, with notes, ratings and email drafts
-- **Fairness built in:** blind screening, and experience is shown but never scored
-- **Two apps:** a Next.js web app on Vercel and a Python Streamlit dashboard over 4,700 demo resumes
+- **Real day-by-day plans:** travel times, must-see places and ticket prices for 12 destinations
+- **Budget that adapts:** the slider follows the trip length, starting city and Budget, Comfort or Luxury stay
+- **Save and share:** send any trip as a link, stored in an online SQLite database
+- **Live weather:** a daily forecast for trips in the next 16 days
+- **Tested on every push:** 28 automated tests and security scans, then an automatic deploy
 
-`Python` `scikit-learn` `pandas` `Streamlit` `Next.js` `React` `TypeScript` `Vercel` `GitHub Actions`
+`JavaScript` `HTML` `CSS` `Python` `FastAPI` `SQLite` `Turso` `Render` `GitHub Actions`
 
 ## More projects
 
@@ -63,6 +63,6 @@ hardened one, while a separate SOC console watches every login and query.
 | Languages | Python, TypeScript, JavaScript, SQL |
 | AI and LLMs | Tool-calling agents, Groq, Gemini, prompt-injection defences, evaluation |
 | Data and ML | pandas, scikit-learn, Fairlearn, TF-IDF, NumPy |
-| Web | Next.js, React, Flask, Streamlit, HTML, CSS |
+| Web | Next.js, React, FastAPI, Flask, Streamlit, HTML, CSS |
 | Security | OWASP Top 10, secure coding, access control, security logging, incident response |
 | Tools | Git, GitHub Actions, VS Code, Vercel, Render |
